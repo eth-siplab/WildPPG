@@ -1,20 +1,16 @@
-# Overview
-
-The WildPPG dataset and associated code are currently released for review purposes only and must not be shared, or used besides aforementioned purpose. Upon publication, this clause will be removed and data/code will be released under the following licenses:
-
 # WildPPG dataset
 
 All data is released under CC BY-NC-SA 4.0 license (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International)
 
 ## CC BY-NC-SA 4.0
 You are free to:
-- Share — copy and redistribute the material in any medium or format
--  Adapt — remix, transform, and build upon the material 
+- Share â€” copy and redistribute the material in any medium or format
+-  Adapt â€” remix, transform, and build upon the material 
 
 Under the following terms:
-- Attribution — You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-- NonCommercial — You may not use the material for commercial purposes .
-- ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original. 
+- Attribution â€” You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+- NonCommercial â€” You may not use the material for commercial purposes .
+- ShareAlike â€” If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original. 
 
 More information: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
